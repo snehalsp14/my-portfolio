@@ -1,0 +1,156 @@
+
+.projects-section {
+  min-height: 100vh;
+  padding: 75px 6%;
+  background: #f4f7fc;
+}
+
+.projects-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.projects-heading span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.projects-heading h1 {
+  color: #172554;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.projects-heading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+.project-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #e5eaf3;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.project-number {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.project-type {
+  color: #475569;
+  background: #eff6ff;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.project-card h2 {
+  color: #172554;
+  font-size: 25px;
+  margin-bottom: 6px;
+}
+
+.project-card h4 {
+  color: #2563eb;
+  font-size: 14px;
+  margin: 0 0 18px;
+}
+
+.project-description {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 72px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.tech-stack span {
+  background: #f1f5f9;
+  color: #334155;
+  padding: 7px 11px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.project-card h3 {
+  color: #172554;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.project-card ul {
+  padding-left: 19px;
+  margin: 0;
+}
+
+.project-card li {
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-section {
+    padding: 50px 5%;
+  }
+
+  .projects-heading h1 {
+    font-size: 28px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-description {
+    min-height: auto;
+  }
+}
