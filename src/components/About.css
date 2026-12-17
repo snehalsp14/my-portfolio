@@ -1,0 +1,171 @@
+.about-section {
+  flex: 1;
+  padding: 75px 6%;
+  background: #f4f7fc;
+  display: flex;
+  align-items: center;
+}
+
+.about-container {
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-heading span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.about-heading h1 {
+  color: #172554;
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Left Bio Card */
+.about-bio {
+  background: #ffffff;
+  padding: 36px;
+  border-radius: 14px;
+  border: 1px solid #e5eaf3;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+}
+
+.about-bio h3 {
+  color: #172554;
+  font-size: 22px;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.about-bio p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.about-bio strong {
+  color: #1e293b;
+}
+
+.about-buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  background: #0284c7;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 0.25s;
+}
+
+.btn-primary:hover {
+  background: #0369a1;
+}
+
+.btn-outline {
+  padding: 12px 24px;
+  background: transparent;
+  color: #0284c7;
+  border: 1.5px solid #0284c7;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.25s;
+}
+
+.btn-outline:hover {
+  background: #e0f2fe;
+}
+
+/* Right Highlight Cards */
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.highlight-card {
+  background: #ffffff;
+  padding: 22px 26px;
+  border-radius: 12px;
+  border: 1px solid #e5eaf3;
+  border-left: 4px solid #0284c7;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.highlight-card:hover {
+  transform: translateX(6px);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.highlight-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.highlight-card h4 {
+  color: #172554;
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.highlight-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 50px 5%;
+  }
+
+  .about-heading h1 {
+    font-size: 28px;
+  }
+
+  .about-bio {
+    padding: 24px;
+  }
+}

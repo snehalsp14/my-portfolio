@@ -1,0 +1,129 @@
+.skills-section {
+  flex: 1;
+  padding: 75px 6%;
+  background: #f4f7fc;
+  display: flex;
+  align-items: center;
+}
+
+.skills-wrapper {
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.skills-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.skills-heading span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.skills-heading h1 {
+  color: #172554;
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.skills-heading p {
+  color: #64748b;
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 2x2 Balanced Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.skill-group-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  border: 1px solid #e5eaf3;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.skill-group-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.09);
+}
+
+.skill-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.skill-group-card h3 {
+  color: #172554;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.skill-desc {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+/* Skill Badges */
+.skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-pill {
+  background: #f0f9ff;
+  color: #0284c7;
+  border: 1px solid #bae6fd;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.skill-pill:hover {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-section {
+    padding: 50px 5%;
+  }
+
+  .skills-heading h1 {
+    font-size: 28px;
+  }
+
+  .skill-group-card {
+    padding: 24px;
+  }
+}
